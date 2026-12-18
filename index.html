@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense tracker</title>
+    <link rel="Stylesheet" href="Style.css">
+</head>
+<body>
+
+    <h2>Student Expense Tracker</h2>
+  <h3>Total Spent: ₹<span id="total">0</span></h3>
+
+  
+  <input type="text" id="name" placeholder="Expense Name">
+  <input type="number" id="amount" placeholder="Amount (₹)">
+
+  <select id="category">
+    <option value="Food">Food</option>
+    <option value="Travel">Travel</option>
+    <option value="Shopping">Shopping</option>
+    <option value="Education">Education</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <button onclick="addExpense()">Add Expense</button>
+
+  
+  <ul id="expense-list"></ul>
+
+  <button class="delete-btn">Delete Expense</button>
+
+  <script src="script.js"></script>
+    
+</body>
+</html>
